@@ -1,0 +1,51 @@
+.header{
+  width: 100%;
+  min-height: 35vh;
+
+  background-image:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)),
+    url('https://images6.alphacoders.com/876/876589.jpg');
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  padding: 20px;
+}
+
+.header-overlay{
+  max-width: 900px;
+}
+
+.header h1{
+  font-size: 70px;
+  color: #00e5ff;
+  margin-bottom: 15px;
+  text-shadow: 3px 3px 10px black;
+}
+
+.header p{
+  font-size: 26px;
+  color: white;
+  text-shadow: 2px 2px 8px black;
+}
+
+@media(max-width:700px){
+
+  .header{
+    min-height: 28vh;
+  }
+
+  .header h1{
+    font-size: 42px;
+  }
+
+  .header p{
+    font-size: 18px;
+  }
+
+}
